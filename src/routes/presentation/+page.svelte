@@ -2,6 +2,11 @@
   const presentations = [
     { 
       titre: "Humanités numériques et patrimoine culturel : enjeux et perspectives",
+      evenement: "Université de MontréaL",
+      date: "2026-11-11",
+      url: "https://contributions.zoerenaudie.com/2026coursTheoriesNum/"
+    },{ 
+      titre: "Histoire de l'art et muséologie numériques  : outils, collections, données",
       evenement: "Université d'Ottawa",
       date: "2026-10-16",
       url: "https://contributions.zoerenaudie.com/2026coursOttawa/"

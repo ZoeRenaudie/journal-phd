@@ -19,36 +19,37 @@ ORCID : 0009-0001-5825-8624
 
 **Chapitres de livre**
 
-**Renaudie, Zoë**. 2027. Le monde de *Feux pâles*, exposition ou œuvre-réseau. Dans Gaspard Salatko et al. (dir.), *Objet en crise : la conservation à la croisée des mondes*. Villeneuve-d’Ascq, France : Presses Universitaires du Septentrion.
+**Renaudie, Zoë**. [sous-presse]. Le monde de *Feux pâles*, exposition ou œuvre-réseau. Dans Gaspard Salatko et al. (dir.), *Objet en crise : la conservation à la croisée des mondes*. Villeneuve-d’Ascq, France : Presses Universitaires du Septentrion.
+
+Miclo, Anne-Sophie, et **Renaudie, Zoë**. [sous-presse]. « Acceptation de la dégradation ». In Encyclopédie numérique NUCMA. CIECO.
 
 **Actes de colloque (avec comité de lecture)**
 
 **Renaudie, Zoë**, David Valentine, et Emmanuel Château-Dutier. 2026. « Display : Une Infrastructure Sémantique Pour La Documentation Structurée Des Accrochages d’exposition ». In Actes de La Conférence Humanistica, édité par Serena Crespi, Simon Gabay, Martin Grandjean, Ariane Pinche, et Marie Puren et Léa Saint-Raymond. Anthology of Computers and the Humanities. https://doi.org/10.63744/ju117YgD6qgM.
 
-**Renaudie, Zoë** (2024). Not following the book: A journey from museum conservator to digital humanities researcher through the creation of a contemporary art management database. In *Proceedings of the DHNB 2024 Conference* (Reykjavik, Islande).
+**Renaudie, Zoë**. 2024. Not following the book: A journey from museum conservator to digital humanities researcher through the creation of a contemporary art management database. In *Proceedings of the DHNB 2024 Conference* (Reykjavik, Islande).
 
 **Articles avec comité de lecture**
 
-**Renaudie, Zoë**. [accepté]. «Le compost comme troisième temps : décomposition queer et horizon non 
-advenu» “We live without a future. That’s what’s queer.” Penser la finitude et le futur au queer, Revue Post-Scriptum, n° 44, Montréal. 
-
-Miclo, Anne-Sophie, **Renaudie, Zoë**, & Saulnier, Geneviève (sous presse). Acceptation de l’usure. *Encyclopédie des nouveaux usages des collections* [édition numérique].
+**Renaudie, Zoë**. [accepté]. « Le compost queer comme épistémologie du temps de l’œuvre » “We live without a future. That’s what’s queer.” Penser la finitude et le futur au queer, Revue Post-Scriptum, n° 44, Montréal. 
 
 Martens, David, et al. (dont **Renaudie, Zoë**)  2026. « « M’as-tu vue ? » Vers la constitution d’une banque de photographies d’expositions - Proposition de protocole ». Les Cahiers de muséologie, juillet 6. http://bibli-cloud15.segi.ulg.ac.be/2406-7202/index.php?id=2116.
 
-**Renaudie, Zoë** (2024). La documentation d’exposition : retour d’expérience. *museonum*. <https://medium.com/museonum/la-documentation-dexposition-retour-d-exp%C3%A9rience-309521484918>
+**Renaudie, Zoë**. 2020. The world of *Pale Fires*, an exhibition put to the test of conservation. *ICAR*, 4, 204–217. https://icarthejournal.asp.waw.pl/index.php/resources/
 
-**Renaudie, Zoë** (2020). The world of *Pale Fires*, an exhibition put to the test of conservation. *ICAR*, 4, 204–217. https://icarthejournal.asp.waw.pl/index.php/resources/
-
-**Renaudie, Zoë** (2018). Conservation du concept, restauration contre l’oubli. *Marges*, 27(2), 110–121. https://doi.org/10.4000/marges.1559
+**Renaudie, Zoë**. 2018. Conservation du concept, restauration contre l’oubli. *Marges*, 27(2), 110–121. https://doi.org/10.4000/marges.1559
 
 **Articles sans comité de lecture**
 
-**Renaudie, Zoë** (2017). Le monde de *Feux pâles* : l’exposition à l’épreuve de la conservation-restauration (Mémoire de recherche, École Supérieure d’Art d’Avignon). http://hdl.handle.net/1866/40417
+**Renaudie, Zoë**. [accepté]. «L'exposition comme unité processuelle : variabilité et conservation-restauration». Dans les actes du colloque Chercher-exposer-trouver #2. (2 et 3 avril 2026).
 
-**Renaudie, Zoë** (2015). L’exposition artistique peut-elle devenir une œuvre d’esprit ? *Semin’R, Investigations in and on conservation*. https://seminesaa.hypotheses.org/4144
+**Renaudie, Zoë**. 2024. La documentation d’exposition : retour d’expérience. *museonum*. <https://medium.com/museonum/la-documentation-dexposition-retour-d-exp%C3%A9rience-309521484918>
 
-**Renaudie, Zoë** (2015). Exposition d’une exposition de Daniel Buren ou l’exposition comme œuvre d’art. *Semin’R, Investigations in and on conservation*. https://seminesaa.hypotheses.org/3129
+**Renaudie, Zoë**. 2017. Le monde de *Feux pâles* : l’exposition à l’épreuve de la conservation-restauration (Mémoire de recherche, École Supérieure d’Art d’Avignon). http://hdl.handle.net/1866/40417
+
+**Renaudie, Zoë**. 2015. L’exposition artistique peut-elle devenir une œuvre d’esprit ? *Semin’R, Investigations in and on conservation*. https://seminesaa.hypotheses.org/4144
+
+**Renaudie, Zoë**. 2015. Exposition d’une exposition de Daniel Buren ou l’exposition comme œuvre d’art. *Semin’R, Investigations in and on conservation*. https://seminesaa.hypotheses.org/3129
 
 ### Communications
 
@@ -94,9 +95,13 @@ Delattre, Camille, **Renaudie, Zoë** (2025, novembre 13). Parcours histoire de 
 
 **Renaudie, Z** (2025, octobre 16). La documentation dans la vie de l'œuvre. *Cours de maîtrise Art et Sociologie*, Université de Montréal.
 
+-Renaudie, Zoë, Valentine, David, & Château-Dutier, Emmanuel (2025, juin 17). *Présentation du développement de l'interface de Display*.  CIECO, Montréal.
+
 **Renaudie, Zoë** (2025, avril 9). Déjouer le temps de l’exposition : expérimentations et résistances. *Colloque Indiscipliner la discipline : nouvelles approches théoriques et critiques en histoire de l’art et muséologie*, Montréal.
 
 Château-Dutier, Emmanuel, Valentine, David, & **Renaudie, Zoë** (2024, décembre 17). Documenting exhibition with Semantic Web. *Journée d’étude La documentation des expositions. L’Ouvroir*, Montréal.
+
+**Renaudie, Zoë**, Valentine, David, & Château-Dutier, Emmanuel (2024, octobre 28). *Atelier Display : documenter des accrochages de collection à l’aide d’une approche ontologique*.  L’Ouvroir, Montréal.
 
 **Renaudie, Zoë** (2024, octobre 17). Humanités numériques dans les musées : outils pour l’histoire de l’art et la muséologie. *HAR4710 : Histoire de l’art et muséologie à l’UQAM*, Montréal.
 
@@ -235,6 +240,10 @@ Stage au département de la restauration de sculpture, sous la direction de Seba
 2018 L’oeuvre en mouvement, Odile Michel, Cipac
 
 ## Distinctions
+
+**Bourse SubStance 2026-2027 pour l'exploration numérique - Faculté des arts et des sciences (CA)**  
+Obtention : décembre 2026
+Bourse d'excellence
 
 **Bourse Muséodoc - Faculté des arts et des sciences (CA)**  
 Obtention : novembre 2026
