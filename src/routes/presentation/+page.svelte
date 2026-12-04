@@ -1,6 +1,11 @@
 <script>
   const presentations = [
     { 
+      titre: "L’exposition face au constat d’état : le meshwork comme approche de conservation-restauration",
+      evenement: "Forum doctoral Doc-Inter, Université de MontréaL",
+      date: "2026-12-04",
+      url: "https://contributions.zoerenaudie.com/2026forumdoc/"
+    },{ 
       titre: "Humanités numériques et patrimoine culturel : enjeux et perspectives",
       evenement: "Université de MontréaL",
       date: "2026-11-11",
